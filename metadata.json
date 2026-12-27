@@ -1,0 +1,6 @@
+{
+  "name": "ION Prime Build Path Scaffold",
+  "description": "Interactive architecture scaffold explorer, governance matrix, selective ingestion review queue, and SHA-256 verification workbench for the ION Prime manifest.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
